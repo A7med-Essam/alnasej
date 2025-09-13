@@ -1,0 +1,152 @@
+[
+  {
+    "fID": 1,
+    "fName": "يومية عامة",
+    "fNameA": "يومية عامة",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 2,
+    "fName": "سندات قبض نقدية",
+    "fNameA": "سندات قبض نقدية",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 3,
+    "fName": "سندات صرف نقدية",
+    "fNameA": "سندات صرف نقدية",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 4,
+    "fName": "سندات صرف شيكات",
+    "fNameA": "سندات صرف شيكات",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 5,
+    "fName": "سندات قبض شيكات",
+    "fNameA": "سندات قبض شيكات",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 6,
+    "fName": "يومية عهد ",
+    "fNameA": "يومية عهد ",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 7,
+    "fName": "تحويل مخزني",
+    "fNameA": "تحويل مخزني",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 8,
+    "fName": "صرف مخزني",
+    "fNameA": "صرف مخزني",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 9,
+    "fName": "مبيعات",
+    "fNameA": "مبيعات",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 10,
+    "fName": "التصليح",
+    "fNameA": "التصليح",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 11,
+    "fName": "مرتجعات",
+    "fNameA": "مرتجعات",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 12,
+    "fName": "سداد موردين",
+    "fNameA": "سداد موردين",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 13,
+    "fName": "مشتريات محلية",
+    "fNameA": "مشتريات محلية",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 14,
+    "fName": "مشتريات خارجية",
+    "fNameA": "مشتريات خارجية",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "fID": 15,
+    "fName": "قيود تسوية",
+    "fNameA": "قيود تسوية",
+    "fParentID": 0,
+    "fSerType": 0,
+    "fSerial": 0,
+    "Active": true,
+    "IsDeleted": false
+  }
+]

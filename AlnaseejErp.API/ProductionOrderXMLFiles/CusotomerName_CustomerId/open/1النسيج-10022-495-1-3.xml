@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<OrderMaster Number="10022-495-1-3" Reseller="10022" Reference="From 1النسيج" Order-Date="05/02/2022 13:47:40">
+  <Remarks />
+  <Orders>
+    <Order Number="10022-495-1-3" Order-Date="05/02/2022 13:47:40">
+      <Item Number="100101" Quantity="1" />
+      <Fabric Number="100" Color="" Width="1780" />
+      <Variations>
+        <Variation Name="Thobe Regular Finish" />
+        <Variation Name="Dummy_XML_Value" />
+        <Variation Name="Dummy_XML_Value" />
+        <Variation Name="Dummy_XML_Value" />
+        <Variation Name="Dummy_XML_Value" />
+        <Variation Name="Dummy_XML_Value" />
+        <Variation Name="Dummy_XML_Value" />
+        <Variation Name="Dummy_XML_Value" />
+        <Variation Name="blend standart" />
+      </Variations>
+      <Programs>
+        <Program VariationName="Cuff Individuel Hight" Type="RealNumber" Value="580" />
+      </Programs>
+      <Measurement Basic-Size="60 XL" Measurement-Table-Name="zakhrafa size">
+        <Type Abbreviation="CH" Name="Chest" Value="0" />
+        <Type Abbreviation="CO" Name="Collar" Value="6" />
+        <Type Abbreviation="SH" Name="Shoulder" Value="0" />
+        <Type Abbreviation="WA" Name="Waist" Value="0" />
+        <Type Abbreviation="CO" Name="Collar" Value="0" />
+        <Type Abbreviation="WR" Name="Wrist" Value="25" />
+        <Type Abbreviation="HP" Name="Hip" Value="0" />
+        <Type Abbreviation="SW" Name="sleeve width" Value="0" />
+        <Type Abbreviation="BO" Name="Bottom" Value="5" />
+        <Type Abbreviation="WB" Name="Width bottom" Value="23" />
+        <Type Abbreviation="SL" Name="Sleeve" Value="6" />
+        <Type Abbreviation="WR" Name="Wrist" Value="55" />
+        <Type Abbreviation="BL" Name="Back length" Value="4" />
+        <Type Abbreviation="FL" Name="Front length" Value="52" />
+        <Type Abbreviation="EB" Name="Elbow" Value="12" />
+        <Type Abbreviation="SL" Name="Sleeve" Value="54" />
+        <Type Abbreviation="AH" Name="Arm hole" Value="23" />
+        <Type Abbreviation="FW" Name="Front Width" Value="13" />
+      </Measurement>
+    </Order>
+  </Orders>
+</OrderMaster>

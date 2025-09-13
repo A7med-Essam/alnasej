@@ -1,0 +1,39 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net5.0</TargetFramework>
+    <NoWin32Manifest>true</NoWin32Manifest>
+    <UserSecretsId>7dd5a454-fb4f-4afc-841c-c8265bc14efd</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Controllers\Images\**" />
+    <Content Remove="Controllers\Images\**" />
+    <EmbeddedResource Remove="Controllers\Images\**" />
+    <None Remove="Controllers\Images\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="5.0.9" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="3.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="5.0.9" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="5.0.9">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.1.5" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AlnaseejErp.Core\AlnaseejErp.Core.csproj" />
+    <ProjectReference Include="..\AlnaseejErp.Shared\AlnaseejErp.Shared.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="ProductionOrderXMLFiles\CusotomerName_CustomerId\error\" />
+    <Folder Include="ProductionOrderXMLFiles\CusotomerName_CustomerId\processed\" />
+    <Folder Include="ProductionOrderXMLFiles\CusotomerName_CustomerId\open\" />
+    <Folder Include="wwwroot\" />
+  </ItemGroup>
+
+</Project>

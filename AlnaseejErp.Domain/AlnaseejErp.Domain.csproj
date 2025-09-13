@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net5.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Abstraction\IGenericSPRepository.cs" />
+    <Compile Remove="DTOs\SP\EmbroideryPriceSettings\ModelPriceSettingsBO.cs" />
+    <Compile Remove="DTOs\SP\EmbroideryPriceSettings\ProductionOperationsBO.cs" />
+    <Compile Remove="DTOs\SP\EmbroideryPriceSettings\TBLGROUPHDRSBO.cs" />
+    <Compile Remove="DTOs\SP\EmbroideryPriceSettings\TBLPAGESFIELDBO.cs" />
+    <Compile Remove="DTOs\SP\EmbroideryPriceSettings\TBLPERMISSIONHEADBO.cs" />
+    <Compile Remove="DTOs\SP\EmbroideryPriceSettings\TBLUSERSBO.cs" />
+    <Compile Remove="DTOs\SP\EmbroideryPriceSettings\UserBankAccountsBO.cs" />
+    <Compile Remove="DTOs\SP\EmbroideryPriceSettings\UserBranchesBO.cs" />
+    <Compile Remove="DTOs\SP\EmbroideryPriceSettings\UserCashBO.cs" />
+    <Compile Remove="DTOs\SP\EmbroideryPriceSettings\UserPrivilegesBO.cs" />
+    <Compile Remove="DTOs\SP\EmbroideryPriceSettings\UserStoresBO.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="DTOs\Administration\UserBranches\" />
+    <Folder Include="Entities\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="5.0.9" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="5.0.9">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="6.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AlnaseejErp.Shared\AlnaseejErp.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

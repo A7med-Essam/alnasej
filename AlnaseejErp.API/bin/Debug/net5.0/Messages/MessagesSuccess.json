@@ -1,0 +1,22 @@
+﻿{
+  "Messages": [
+    {
+      "Id": 1,
+      "DescriptionAR": "تم إنشاؤه بنجاح . ",
+      "DescriptionEN": " Created Successfully . "
+
+    },
+    {
+      "Id": 2,
+      "DescriptionAR": "تم معالجة البيانات بنجاح  . ",
+      "DescriptionEN": " Success. "
+
+    },
+    {
+      "Id": 3,
+      "DescriptionAR": "تم ترحيل الامر بنجاح . ",
+      "DescriptionEN": " Posted Successfuly. "
+
+    }
+  ]
+}

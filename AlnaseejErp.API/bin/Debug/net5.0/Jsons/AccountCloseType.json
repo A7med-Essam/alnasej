@@ -1,0 +1,18 @@
+[
+  {
+    "ID": 1,
+    "EnglishName": "Balance Sheet",
+    "ArabicName": "قائمة المركز المالى",
+    "Description": "",
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 2,
+    "EnglishName": "Profit and Loss",
+    "ArabicName": "قائمة الدخل",
+    "Description": "",
+    "Active": true,
+    "IsDeleted": false
+  }
+]

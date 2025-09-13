@@ -1,0 +1,42 @@
+
+
+  .modal-confirm{
+    max-width: 400px;
+  }
+  .modal-960{
+    max-width: 960px;
+    width: 960px;
+  }
+  .modal-confirm .sm-btn{
+    padding: 10px 16px;
+  }
+
+  @media (min-width: 1280px) and (max-width: 1439px){
+    .modal-960{
+        max-width: 660px;
+        width: 660px;
+    }
+  }
+  @media(min-width:768px){
+
+  }
+
+.modal .modal-footer{
+  padding-top: 4px !important;
+}
+
+.modal .btn-cancel {
+  background: #fff;
+  color: #999fa3;
+  margin-block-end: auto;
+}
+.modal .btn-cancel:hover {
+  background: #f3f4f4;
+  color: #999fa3!important;
+}
+.modal .model-btn,.modal .btn-confirm, .modal .add-btn,.modal .btn-cancel {
+  border-radius: 4px;
+  font-size: 13px;
+  min-width: unset;
+
+}

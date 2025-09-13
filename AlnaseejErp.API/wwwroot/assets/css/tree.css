@@ -1,0 +1,32 @@
+
+.ui-tree .ui-treenode-children {
+    margin: 0;
+    padding: 0 1em 0 0 !important;
+  }
+  
+  body .ui-tree .ui-tree-container .ui-treenode .ui-treenode-content {
+    border: 0 !important;
+  }
+  
+  body .ui-tree .ui-tree-container .ui-treenode .ui-treenode-content .ui-treenode-label.ui-state-highlight {
+    color: white !important;
+    /* border: 0px !important; */
+    background-color: #337ab7 !important;
+  }
+  
+  .ui-treenode-content-selected>.fa-folder-open:before, .ui-treenode-content-selected>.fa-folder:before, .ui-treenode-content-selected>.pi-caret-down:before, .ui-treenode-content-selected>.pi-caret-right:before {
+    color: white !important;
+    /* background-color: #337ab7 !important; */
+  }
+  
+  .ui-treenode-content-selected {
+    background-color: #337ab7 !important;
+  }
+  
+  .ui-treenode-content:not(.ui-treenode-content-selected):hover {
+    background-color: #eaeaea !important;
+    color: #333333 !important;
+  }
+
+
+  

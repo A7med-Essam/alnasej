@@ -1,0 +1,814 @@
+{
+  "shared": {
+    "page": "Page",
+    "of": "Of",
+    "total-items": "Total Items",
+    "next": "Next",
+    "previous": "Previous",
+    "name": "Name",
+    "email": "Email",
+    "mobile": "Mobile",
+    "address": "Address",
+    "number": "Number",
+    "id": "ID",
+    "search": "Search",
+    "update": "Update",
+    "from-date": "From Date",
+    "to-date": "To Date",
+    "date": "Date",
+    "due-date": "Due Date",
+    "status": "Status",
+    "quantity": "Quantity",
+    "yes": "Yes",
+    "no": "No",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "add": "Add",
+    "edit": "Edit",
+    "delete": "Delete",
+    "all": "All",
+    "create": "Create",
+    "price": "Price",
+    "total": "Total",
+    "amount": "Anount",
+    "no-data-found": "No Data Found",
+    "full-name": "Full Name",
+    "commission-percent": "Commission Percent",
+    "invoice-id": "Invoice No",
+    "account": "Account",
+    "name-arabic": "Arabic Name",
+    "name-english": "English Name",
+    "code": "Code",
+    "select-plz": "Select Pleaze",
+    "value": "Value",
+    "employee": "Employee",
+    "custody": "Custody",
+    "supplier": "Supplier",
+    "client": "Client",
+    "phone": "Phone",
+    "actions": "Actions",
+    "activate": "Activate",
+    "rate": "Rate",
+    "de-activate": "Deactivate",
+    "refresh": "Refresh",
+    "currency": "Currency",
+    "active": "Active",
+    "unit-price": "Unit Price",
+    "batch-number": "Batch Number",
+    "expiration-date": "Expiration Date",
+    "details": "Details",
+    "request-id": "Request ID",
+    "logout": "Logout",
+    "english-name": "English Name",
+    "english": "English",
+    "arabic-name": "Arabic Name",
+    "arabic": "Arabic",
+    "description": "Description",
+    "item": "Item",
+    "user-name": "User Name",
+    "password": "Password",
+    "new-password": "New Password",
+    "language": "Language",
+    "userprepaid": "Prepaid",
+    "userdiscount": "Discount",
+    "upload-excel": "Upload Excel",
+    "selection": "Selection",
+    "export": "Export",
+    "export-excel": "Export Excel",
+    "reports": "Reports",
+    "branch": "Branch",
+    "delete-confirmation": {
+      "title": "Delete Confirmation",
+      "message": "Are You sure You want to Delete",
+      "yes-all": "Confirm Delete All",
+      "yes": "Confirm",
+      "cancel": "Cancel"
+    },
+    "validation": {
+      "required": "Required Field.",
+      "max-length": "Max Length Validation.",
+      "min-length": "Min Length Validation.",
+      "only-numbers": "obly number valid.",
+      "email": "Invalid Email",
+      "mobile": "Invalid Mobile Number",
+      "phone-repeat": "Phone number is repeated"
+    },
+    "welcome-page": "Welcome to Ezar."
+  },
+  "login": {
+    "username": "Username",
+    "password": "Password",
+    "remember-me": "Remember Me",
+    "login": "Login",
+    "login-to-ezar": "Login To Ezar System"
+  },
+  "vendor": {
+    "menu": "Vendor",
+    "main": {
+      "menu": "Vendor",
+      "title": "Vendor",
+      "title-create": "Create Vendor",
+      "title-edit": "Edit Vendor"
+    }
+  },
+  "administartion": {
+    "menu": "Administration",
+    "user-group": {
+      "menu": "User Group",
+      "title": "User Group",
+      "title-create": "Craete User Group",
+      "title-edit": "Edit User Group"
+    },
+    "group-permission": {
+      "menu": "Group Permission",
+      "title": "Group Permission",
+      "title-create": "Create Group Permission",
+      "title-edit": "Edit Group Permission"
+    },
+    "user": {
+      "menu": "User",
+      "title": "User",
+      "title-create": "Create User",
+      "title-edit": "Edit User",
+      "user-id": "User ID",
+      "user-name": "Username",
+      "emp-name": "Employee Name",
+      "group-name": "Group Name",
+      "sales": "Sales",
+      "status": "Status",
+      "language": "Language",
+      "discountValue": "Discount Value",
+      "brand": " Brand ",
+      "branch": "Branch",
+      "rePassword": " Confirm Password ",
+      "password": "Password ",
+      "userprepaid": "User Prepaid",
+      "userdiscount": "User Discount"
+    },
+    "user-privileges": {
+      "menu": "User Privileges",
+      "title": "User Privileges",
+      "user-name": "Username"
+    },
+    "change-password": {
+      "menu": "Change Password",
+      "title": "Change Password",
+      "user-name": "Username",
+      "password": "Old Password",
+      "newPassword": "New Password ",
+      "confirmPass": "Confirm Password"
+    },
+    "change-branch": {
+      "menu": "Change Branch",
+      "title": "Change Branch"
+    },
+    "change-language": {
+      "menu": "Change Language",
+      "title": "Change Language"
+    },
+    "user-branches": {
+      "menu": "User Branches",
+      "title": "User Branches"
+    },
+    "user-stores": {
+      "menu": "User Stores",
+      "title": "User Stores",
+      "store-id": "Store ID",
+      "store-name": "Store Name"
+    },
+    "user-cash": {
+      "menu": "User Cash",
+      "title": "User Cash"
+    },
+    "user-bank": {
+      "menu": "User Bank",
+      "title": "User Bank"
+    },
+    "system-transaltion": {
+      "menu": "System Translation",
+      "title": "System Translation",
+      "title-create": "Create Translation",
+      "title-edit": "Edit Translation"
+    }
+  },
+  "main-system": {
+    "menu": "Main System",
+    "company": {
+      "menu": "Company",
+      "title": "Company",
+      "company-data": "Company Data"
+    },
+    "brand": {
+      "menu": "Brand",
+      "title": "Brand",
+      "title-create": "Create Brand",
+      "title-edit": "Edit Brand"
+    },
+    "country": {
+      "menu": "Country",
+      "title": "Country",
+      "title-create": "Create Country",
+      "title-edit": "Edit Country"
+    },
+    "state": {
+      "menu": "State",
+      "title": "State",
+      "title-create": "Create State",
+      "title-edit": "Edit State"
+    },
+    "city": {
+      "menu": "City",
+      "title": "City",
+      "title-create": "Create City",
+      "title-edit": "Edit City"
+    },
+    "branch": {
+      "menu": "Branch",
+      "title": "Branch",
+      "title-create": "Create Branch",
+      "title-edit": "Edit Branch"
+    },
+    "department": {
+      "menu": "Department",
+      "title": "Department",
+      "title-create": "Create Department",
+      "title-edit": "Edit Department"
+    },
+    "section": {
+      "menu": "Section",
+      "title": "Section",
+      "title-create": "Create",
+      "title-edit": "Edit Section"
+    },
+    "employee": {
+      "menu": "Employee",
+      "title": "Employee",
+      "title-create": "Create Employee",
+      "title-edit": "Edit Employee"
+    },
+    "warehouse": {
+      "menu": "Warehouse",
+      "title": "Warehouse",
+      "title-create": "Create Warehouse",
+      "title-edit": "Edit Warehouse"
+    },
+    "location": {
+      "menu": "Location",
+      "title": "Location",
+      "title-create": "Create",
+      "title-edit": "Edit Location"
+    },
+    "customer": {
+      "menu": "Customer",
+      "title": "Customer",
+      "title-create": "Create Customer",
+      "title-edit": "Edit Customer"
+    },
+    "supplier": {
+      "menu": "Supplier",
+      "title": "Supplier",
+      "title-create": "Create Supplier",
+      "title-edit": "Edit Supplier"
+    }
+  },
+  "accounting":{
+    "menu":"Accounts",
+    "account-setting":{
+      "menu":"Account Settings",
+      "title":"Account Settings"
+    },
+    "cost-center":{
+      "menu":"Cost Centers",
+      "title":"Cost Centers"
+    },
+    "account-group":{
+      "menu":"Account Groups",
+      "title":"Account Groups",
+      "title-create":"New Account Group",
+      "title-edit":"Edit Account Group"
+    },
+    "account-chart":{
+      "menu":"Account Tree",
+      "title":"Account Tree"
+    },
+    "system-account":{
+      "menu":"System Accounts",
+      "title":"System Accounts"
+    },
+    "financial-period":{
+      "menu":"Financial Periods",
+      "title":"Financial Periods",
+      "title-create":"New Financial Period",
+      "title-edit":"Edit Financial Period"
+    },
+    "journal-type":{
+      "menu":"Journal Types",
+      "title":"Journal Types",
+      "title-create":"New Journal Type",
+      "title-edit":"Edit Journal Type"
+    },
+    "currency":{
+      "menu":"Currencies",
+      "title":"Currencies",
+      "title-create":"New Currency",
+      "title-edit":"Edit Currency"
+    },
+    "cash-box":{
+      "menu":"Cash Boxes",
+      "title":"Cash Boxes",
+      "title-create":"New Cash Box",
+      "title-edit":"Edit Cash Box"
+    },
+    "bank":{
+      "menu":"Banks",
+      "title":"Banks",
+      "title-create":"New Bank",
+      "title-edit":"Edit Bank"
+    },
+    "bank-account":{
+      "menu":"Bank Accounts",
+      "title":"Bank Accounts",
+      "title-create":"New Bank Account",
+      "title-edit":"Edit Bank Account"
+    },
+    "journal-voucher":{
+      "menu":"Journal Vouchers",
+      "title":"Journal Vouchers",
+      "title-create":"New Journal Voucher",
+      "title-edit":"Edit Journal Voucher"
+    },
+    "cash-receipt":{
+      "menu":"Cash Receipts",
+      "title":"Cash Receipts",
+      "title-create":"New Cash Receipt",
+      "title-edit":"Edit Cash Receipt"
+    },
+    "cash":{
+      "menu":"Cash Payments",
+      "title":"Cash Payments",
+      "title-create":"New Cash Payment",
+      "title-edit":"Edit Cash Payment"
+    },
+    "cheque-receipt":{
+      "menu":"Bank Cheque Receipts",
+      "title":"Bank Cheque Receipts",
+      "title-create":"New Bank Cheque Receipt",
+      "title-edit":"Edit Bank Cheque Receipt"
+    },
+    "cheque":{
+      "menu":"Bank Cheques",
+      "title":"Bank Cheques",
+      "title-create":"New Bank Cheque",
+      "title-edit":"Edit Bank Cheque"
+    },
+    "vat-calculation":{
+      "menu":"VAT Calculation",
+      "title":"VAT Calculation"
+    },
+    "close-financial-year":{
+      "menu":"Close Financial Year",
+      "title":"Close Financial Year"
+    },
+    "account-statement":{
+      "menu":"Account Statement",
+      "title":"Account Statement"
+    },
+    "main-account-statement":{
+      "menu":"Main Account Statement",
+      "title":"Main Account Statement"
+    },
+    "cost-center-statement":{
+      "menu":"Cost Center Report",
+      "title":"Cost Center Report"
+    },
+    "trial-balance-statement":{
+      "menu":"Trial Balance",
+      "title":"Trial Balance"
+    },
+    "profit-loss-statement":{
+      "menu":"Profit and Loss Statement",
+      "title":"Profit and Loss Statement"
+    },
+    "balance-sheet-statement":{
+      "menu":"Balance Sheet",
+      "title":"Balance Sheet"
+    }
+  },
+  "product-management": {
+    "menu": "Product Management",
+    "products-tree": {
+      "menu": "Products Tree",
+      "title": "Products Tree"
+    },
+    "item-type": {
+      "menu": "Item Type",
+      "title": "Item Type"
+    },
+    "model": {
+      "menu": "Model",
+      "title": "Model"
+    },
+    "measurement-unit": {
+      "menu": "Unit Measurement",
+      "title": "Unit Measurement",
+      "title-create": "Create Unit Measurement",
+      "title-edit": "Edit Unit Measurement"
+    },
+    "product-details": {
+      "menu": "Products Details",
+      "title": "Products Details",
+      "title-create": "Create Products Details",
+      "title-edit": "Edit Products Details"
+    },
+    "unit-conversion": {
+      "menu": "Unit Conversion",
+      "title": "Unit Conversion",
+      "title-create": "Create Unit Conversion",
+      "title-edit": "Edit Unit Conversion"
+    }
+  },
+  "inventory": {
+    "menu": "Inventory",
+    "reports": "Reports",
+    "withdraw-type": {
+      "menu": "Withdraw Type",
+      "title": "Withdraw Type",
+      "title-create": "Create Withdraw Type",
+      "title-edit": "Edit Withdraw Type"
+    },
+    "transaction-in-type": {
+      "menu": "Inventory Opening Balances",
+      "title": "Inventory Opening Balances",
+      "title-create": "Create Opening Balances",
+      "title-edit": "Edit Opening Balances"
+    },
+    "good-transfer": {
+      "menu": "Good Transfer",
+      "title": "Good Transfer",
+      "title-create": "Create Good Transfer",
+      "title-edit": "Edit Good Transfer"
+    },
+    "good-receive": {
+      "menu": "Good Receive",
+      "title": "Good Receive",
+      "title-create": "Create Good Receive",
+      "title-edit": "Edit Good Receive"
+    },
+    "withdraw-raw-material": {
+      "menu": "Withdraw Raw Material",
+      "title": "Withdraw Raw Material",
+      "title-create": "Create Withdraw Raw Material",
+      "title-edit": "Edit Withdraw Raw Material"
+    },
+    "inventory-count": {
+      "menu": "Inventory Count",
+      "title": "Inventory Count",
+      "title-create": "Create Inventory Count",
+      "title-edit": "Edit Inventory Count"
+    },
+    "inventory-item-adjustment": {
+      "menu": "Inventory Item Adjstment",
+      "title": "Inventory Item Adjstment"
+    },
+    "item-movement-card": {
+      "title": "Item Movement Card"
+    },
+    "group-items": {
+      "title": "Good Items"
+    },
+    "group-items-balance": {
+      "title": "Group Items Balance"
+    },
+    "item-balance": {
+      "title": "Item Balance"
+    },
+    "item-cost-rate": {
+      "title": "Item Cost Rate"
+    },
+    "item-purchase-price": {
+      "title": "Items Purchase Price"
+    },
+    "items-reorder-point": {
+      "title": "Items Reorder Point"
+    },
+    "stock-item-movements": {
+      "title": "Stock Item Movements"
+    },
+    "supplier-item-movements": {
+      "title": "Supplier Item Movements"
+    },
+    "stock-item-balance-and-cost": {
+      "title": "Stock Item Balance And Cost"
+    },
+    "search-items": {
+      "title": "Search Items"
+    },
+    "items-safety-point": {
+      "title": "Items Safety Point"
+    },
+    "stock-item-balance": {
+      "title": "Stock Item Balance"
+    }
+  },
+  "purchasing": {
+    "menu": "Purchasing",
+    "credit-invoice": {
+      "menu": "Credit Invoice",
+      "title": "Credit Invoice",
+      "title-create": "Create Credit Invoice",
+      "title-edit": "Edit Credit Invoice"
+    },
+    "cash-invoice": {
+      "menu": "Cash Invoice",
+      "title": "Cash Invoice",
+      "title-create": "Create Cash Invoice",
+      "title-edit": "Edit Cash Invoice"
+    },
+    "Outstandinginvoicevalue": "Net Value"
+  },
+  "sales": {
+    "GentlemensRotation": "Gentlemens Rotation",
+    "GentlemensHandView": "Gentlemens Hand View",
+    "Al-BakkEra": "kabak Rotation",
+    "LengthofAl-Jubezor": "Jabzour Length",
+    "GentlemensCollarDisplay": "Plain Collar Width",
+    "Flip-flopShow": "Flip Width",
+    "GentlemenCollar": "Plain Collar",
+    "ChestPocketHeight": "Chest Pocket Height",
+    "AlSudairi": "Sedary Measurements",
+    "PantsSizes": "Serwal Measurements",
+    "DetailsOfTheDress": "Thobe Details",
+    "DressDetailPhotos": "Thobe Details Photos",
+    "ChangeTheCloth": "Change Cloth",
+    "minimum-value": "Minimum Value",
+    "maximum-value": "Maximum Value",
+    "default-value": "Default Value",
+    "select-photo": "Select Photo",
+    "menu": "Sales",
+    "sales-order": {
+      "menu": "Sales Order",
+      "title": "Sales Order",
+      "title-create": "Create Sales Order",
+      "title-edit": "Edit Sales Order"
+    },
+    "sales-order-type": {
+      "menu": "Sales Order Type",
+      "title": "Sales Order Type",
+      "title-create": "Create Sales Order Type",
+      "title-edit": "Edit Sales Order Type"
+    },
+    "thobe-size": {
+      "menu": "Thobe Size",
+      "title": "Thobe Size",
+      "title-create": "Create Thobe Size",
+      "title-edit": "Edit Thobe Size"
+    },
+    "size-man-update": "Update Size Man",
+    "serwal-measurements": {
+      "menu": "Serwal Measurements",
+      "title": "Serwal Measurements",
+      "title-create": "Create Serwal Measurements",
+      "title-edit": "Edit Serwal Measurements"
+    },
+    "thobe-measurements": {
+      "menu": "Thobe Measurements",
+      "title": "Thobe Measurements",
+      "title-create": "Create Thobe Measurements",
+      "title-edit": "Edit Thobe Measurements"
+    },
+    "sedery-measurements": {
+      "menu": "Sedary Measurements",
+      "title": "Sedary Measurements",
+      "title-create": "Create Sedary Measurements",
+      "title-edit": "Edit Sedary Measurements"
+    },
+    "sales-orders-ready": {
+      "menu": "Fabric Invoice",
+      "title": "Fabric Invoice",
+      "title-create": "Create Fabric Invoice",
+      "title-edit": "Edit Fabric Invoice"
+    },
+    "cash-invoice-type": {
+      "menu": "Accessories Invoice",
+      "title": "Accessories Invoice",
+      "title-create": "Create Accessories Invoice",
+      "title-edit": "Edit Accessories Invoice"
+    },
+    "sales-help": {
+      "title": "Sales Order Help"
+    },
+    "size-man": {
+      "title": "Edit Size Man",
+      "menu": "Size Man"
+    },
+    "recieve-order": {
+      "menu": "Receive Order",
+      "title": "Receive Order"
+    },
+    "daily-sales": {
+      "menu": "Daily Sales"
+    }
+  },
+  "offers-management": {
+    "menu": "Offers Management",
+    "offer-type": {
+      "menu": "Offer Type",
+      "title": "Offer Type",
+      "title-create": "Create Offer Type",
+      "title-edit": "Edit Offer Type"
+    },
+    "offer-reason": {
+      "menu": "Offer Reasons",
+      "title": "Offer Reasons",
+      "title-create": "Create Offer Reason",
+      "title-edit": "Edit Offer Reason"
+    },
+    "groups-offers": {
+      "menu": "Group Offers",
+      "title": "Group Offer",
+      "title-create": "Create Group Offer",
+      "title-edit": "Edit Group Offer"
+    },
+    "items-offers": {
+      "menu": "Items Offers",
+      "title": "Items Offers",
+      "title-create": "Create Items Offers",
+      "title-edit": "Edit Items Offers"
+    }
+  },
+  "sales-reports": {
+    "menu": "Reports",
+    "cash-invoice": {
+      "menu": "Cash Invoice"
+    },
+    "cash-invoice-items": {
+      "menu": "Cash Invoice Items"
+    },
+    "cash-invoice-details": {
+      "menu": "Cash Invoice Details"
+    },
+    "sales-order": {
+      "menu": "Sales Order"
+    },
+    "sales-order-items": {
+      "menu": "Sales Order Items"
+    },
+    "sales-order-details": {
+      "menu": "Sales Order Details"
+    },
+    "sales-order-customer-delivery": {
+      "menu": "Sales Order Customer Delivery",
+      "total-tax-free": "Total Without Tax",
+      "down-payment-value": "Prepaid Value",
+      "down-payment-ratio": "Prepaid Percentage",
+      "pay-ratio": "Paid Percentage",
+      "bill-value": "Invoice Value"
+    },
+    "sales-order-details-cost": {
+      "menu": "Cost Sales Order"
+    },
+    "sales-order-branch-delivery": {
+      "menu": "Sales Order Deliver Branch"
+    },
+    "salesman-commission": {
+      "menu": "Sales Men Commission",
+      "commission-value": "Commission Value",
+      "total-after-commission": "Total After Commission"
+    },
+    "sales-order-invoice": {
+      "menu": "Sales Order Invoice"
+    },
+    "sales-order-embroidery": {
+      "menu": "Sales Order Embroidery"
+    },
+    "change-size-orders": {
+      "menu": "Change Size Orders"
+    },
+    "group-summary": {
+      "menu": "Group Summary",
+      "outer-cloth": "Outer Cloth Quantity",
+      "cloth-inside": "Inner Cloth Quantity",
+      "group-no": "Group Number",
+      "group-name": "Group Name"
+    },
+    "branch-fabric-consumption": {
+      "menu": "Branch Fabric Consumption"
+    },
+    "customer-summary": {
+      "menu": "Customer Summary",
+      "number-of-orders": "Number Of Orders",
+      "order-value": "Orders Order",
+      "value-of-discounts": "Discount Value",
+      "the-amount-of-dresses": "Thobe Quantity",
+      "amount-of-pants": "Serwal Quantity",
+      "amount-of-sidiris": "Sedary Quantity",
+      "amount-of-radish": "Radish Quantity",
+      "select": "Selection"
+    },
+    "fabric-sales": {
+      "menu": "Fabric Sales"
+    },
+    "model-sales": {
+      "menu": "Model Sales"
+    },
+    "cash-collections": {
+      "menu": "تحصيلات الصندوق"
+    },
+    "daily-sales": {
+      "menu": "Daily Sales"
+    },
+    "sales-statistics": {
+      "menu": "Sales Statistics",
+      "detail-sales": "Detail Sales",
+      "total-quantities": "Total Quantities",
+      "total-payment": "Total Payment",
+      "new-customers": "New Customers",
+      "old-customers": "Old Customers",
+      "ready-sales": "Ready Sales"
+    },
+    "sales-shift": {
+      "menu": "Shift Report"
+    },
+    "search-prices": {
+      "menu": "Search Prices",
+      "accessory-no": "Supplement No",
+      "medium": "Average Price"
+    }
+  },
+  "production": {
+    "menu": "production",
+    "production-reports": {
+      "menu": "Reports"
+    },
+    "setting": {
+      "menu": "Settings"
+    },
+    "production-operations-types": "Production Operations Types",
+    "production-operation-workers": {
+      "menu": "Production Operations Workers",
+      "title": "Production Operation"
+    },
+    "production-worker-category": {
+      "menu": "Production Worker Category",
+      "title-create": "Create Production Worker Category",
+      "title-edit": "Edit Production Worker Category"
+    },
+    "production-lines": {
+      "menu": "Production Lines",
+      "title-create": "Create Production Lines",
+      "title-edit": "Edit Production Lines"
+    },
+    "production-operations": {
+      "menu": "Production Operations",
+      "title-create": "Create Production Operations",
+      "title-edit": "Edit Production Operations"
+    },
+    "production-costs": {
+      "menu": "Production Costs",
+      "title": "Production Costs",
+      "title-create": "Create Production Costs",
+      "title-edit": "Edit Production Costs"
+    },
+    "production-settings": {
+      "menu": "Production Settings",
+      "title": "Production Settings",
+      "title-edit": "Edit Production Settings"
+    },
+    "production-workers": {
+      "menu": "Production Workers",
+      "title": "Production Workers",
+      "title-create": "Create Production Workers",
+      "title-edit": "Edit Production Workers"
+    },
+    "workers": {
+      "menu": "Production Workers"
+    },
+    "operation-worker-salary": {
+      "menu": "Operation Worker Salary"
+    },
+    "operation-total-salary": {
+      "menu": "Operation Total Salary"
+    },
+    "production-order-cost": {
+      "menu": "Production Orders Cost"
+    },
+    "print-production-order": {
+      "menu": "Print Production Orders",
+      "title": "Print Production Orders"
+    },
+    "receive-production-orders": {
+      "menu": "Receive Production Orders"
+    },
+    "close-production-order": {
+      "menu": "Close Production Orders",
+      "title-close": "Close"
+    },
+    "production-order-raw-material": {
+      "menu": "Production Orders Raw Materials"
+    },
+    "hourly-cost": "Hour Cost",
+    "duration": "Duration",
+    "youtube-link": "Youtube Link"
+  }
+}

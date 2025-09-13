@@ -1,0 +1,1 @@
+﻿SP_EmbroideryPriceSettings_SelectAll

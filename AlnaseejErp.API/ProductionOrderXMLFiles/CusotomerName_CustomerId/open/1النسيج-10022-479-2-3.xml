@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<OrderMaster Number="10022-479-2-1" Reseller="10022" Reference="From 1النسيج" Order-Date="10/01/2022 00:13:33">
+  <Remarks />
+  <Orders>
+    <Order Number="10022-479-2-2" Order-Date="10/01/2022 00:13:33">
+      <Item Number="100101" Quantity="1" />
+      <Fabric Number="100" Color="" Width="1780" />
+      <Variations>
+        <Variation Name="CHILDREN WITHOUT HIP" />
+        <Variation />
+        <Variation />
+        <Variation />
+        <Variation />
+        <Variation />
+        <Variation />
+        <Variation Name="Shoulder 14" />
+      </Variations>
+      <Programs>
+        <Program VariationName="Cuff Individuel Hight" Type="RealNumber" Value="1" />
+      </Programs>
+      <Measurement Basic-Size="60 XL">
+        <Type Abbreviation="" Name="" Value="0" />
+        <Type Abbreviation="" Name="" Value="0" />
+        <Type Abbreviation="AH" Name="Arm hole" Value="0" />
+        <Type Abbreviation="SL" Name="Sleeve" Value="0" />
+        <Type Abbreviation="EB" Name="Elbow" Value="0" />
+        <Type Abbreviation="FL" Name="Front length" Value="0" />
+        <Type Abbreviation="BL" Name="Back length" Value="0" />
+        <Type Abbreviation="" Name="" Value="0" />
+        <Type Abbreviation="WR" Name="Wrist" Value="0" />
+        <Type Abbreviation="SW" Name="sleeve width" Value="0" />
+        <Type Abbreviation="WB" Name="Width bottom" Value="0" />
+        <Type Abbreviation="BO" Name="Bottom" Value="0" />
+        <Type Abbreviation="HP" Name="Hip" Value="0" />
+        <Type Abbreviation="WA" Name="Waist" Value="0" />
+        <Type Abbreviation="CH" Name="Chest" Value="0" />
+        <Type Abbreviation="CO" Name="Collar" Value="0" />
+        <Type Abbreviation="SH" Name="Shoulder" Value="0" />
+        <Type Abbreviation="" Name="" Value="0" />
+        <Type Abbreviation="WR" Name="Wrist" Value="0" />
+        <Type Abbreviation="" Name="" Value="0" />
+        <Type Abbreviation="" Name="" Value="0" />
+        <Type Abbreviation="CO" Name="Collar" Value="0" />
+        <Type Abbreviation="FW" Name="Front Width" Value="0" />
+        <Type Abbreviation="SL" Name="Sleeve" Value="0" />
+        <Type Abbreviation="" Name="" Value="0" />
+      </Measurement>
+    </Order>
+  </Orders>
+</OrderMaster>

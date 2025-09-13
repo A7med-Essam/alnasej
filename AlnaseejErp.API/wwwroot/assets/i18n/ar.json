@@ -1,0 +1,889 @@
+{
+  "shared": {
+    "name": "الإسم",
+    "email": "بريد إلكتروني",
+    "number": "رقم",
+    "update": "تحديث",
+    "yes": "نعم",
+    "no": "لا",
+    "invoice-id": "رقم الفاتورة",
+    "amount": "المبلغ",
+    "account": "الحساب",
+    "full-name": "الإسم عربي",
+    "name-arabic": "الإسم عربي",
+    "name-english": "الإسم انجليزي",
+    "id": "الرقم",
+    "total": "الإجمالي",
+    "code": "الكود",
+    "select-plz": "أختر من فضلك",
+    "save": "حفظ",
+    "delete": "حذف",
+    "search": "بحث",
+    "cancel": "الغاء",
+    "confirm": "تأكيد",
+    "contain": "يحتوي على",
+    "not-contain": "لا يحتوى على",
+    "start-with": "يساوي",
+    "end-with": "يساوي",
+    "equal": "يساوي",
+    "not-equal": "لا يساوي",
+    "greater": "أكبر من",
+    "greater-equal": "أكبر من او يساوي",
+    "smaller": "أصغر من",
+    "smaller-equal": "أصغر من او يساوي",
+    "empty": "فارغ",
+    "null": "null",
+    "edit": "تعديل",
+    "create": "إضافة",
+    "date": "التاريخ",
+    "value": "المبلغ",
+    "employee": "الموظف",
+    "custody": "العهدة",
+    "supplier": "المورد",
+    "client": "العميل",
+    "address": "العنوان",
+    "phone": "تليفون",
+    "mobile": "موبايل",
+    "due-date": "تاريخ الاستحقاق",
+    "actions": "الخصائص",
+    "activate": "تفعيل",
+    "from-date": "من تاريخ",
+    "to-date": "إلي تاريخ",
+    "rate": "معدل التحويل",
+    "de-activate": "إلغاء تفعيل",
+    "no-data-found": "لا توجد نتائج بحث",
+    "status": "الحالة",
+    "total-items": "عدد العناصر",
+    "add": "أضف",
+    "all": "الكل",
+    "of": "من",
+    "bind": "ربط",
+    "page": "صفحة",
+    "previous": "السابق",
+    "refresh": "تحديث",
+    "next": "التالي",
+    "currency": "العملة",
+    "active": "نشط",
+    "quantity": "الكمية",
+    "unit-price": "سعر الوحده",
+    "price": "السعر",
+    "batch-number": "رقم الباتش",
+    "expiration-date": "تاريخ الصلاحية",
+    "details": "التفاصيل",
+    "request-id": "رقم الطلب",
+    "logout": "تسجيل الخروج",
+    "english-name": "الإسم الإنجليزى",
+    "english": "الانجليزية",
+    "arabic-name": "الإسم العربى",
+    "arabic": "العربية",
+    "description": "الوصف",
+    "item": "الصنف",
+    "commission-percent": "نسبة العمولة",
+    "user-name": "إسم المستخدم",
+    "password":"كلمة السر ",
+    "new-password":"كلمة السر الجديدة",
+    "language":"اللغة",
+    "userprepaid": "نسبة الدفعة المقدمة",
+    "userdiscount": "نسبة الخصم المسموح به",
+    "upload-excel": "إضافة ملف الاكسيل",
+    "selection": "إختيار",
+    "export": "تصدير",
+    "export-excel": "تصدير لملف إكسيل",
+    "reports": "التقارير",
+    "branch": "الفرع",
+    "validation": {
+      "required": "هذا الحقل مطلوب",
+      "max-length": "عدد الحروف أكبر من المحدد",
+      "min-length": "عدد الحروف أقل من المحدد"
+    },
+    "delete-confirmation": {
+      "yes-all": "تأكيد حذف الكل",
+      "yes": "تأكيد",
+      "cancel": "إلغاء",
+      "message": "هل أنت متأكد من إتمام عملية الحذف نهائياً ؟؟"
+    },
+    "welcome-page":"مرحبا بك في إزار"
+  },
+  "login": {
+    "username":"إسم المستخدم",
+    "password":"كلمة السر",
+    "btn":"تسجيل الدخول",
+    "remember-me":"تذكرني",
+    "login":"تسجيل الدخول",
+    "login-to-ezar":"سجل دخولك الان لنظام إزار"
+  },
+  "vendor": {
+    "menu": "مجموعة العملاء",
+    "main": {
+      "menu": "مجموعة العملاء",
+      "title": "مجموعة العملاء",
+      "title-create": "اضافة عميل جديد",
+      "title-edit": "تعديل عميل"
+    }
+  },
+  "administartion": {
+    "menu": "إدارة البرنامج",
+    "user-group": {
+      "menu": "مجموعات المستخدمين",
+      "title": "مجموعات المستخدمين",
+      "title-create": "مجموعة مستخدمين جديدة",
+      "title-edit": "تعديل مجموعة مستخدمين"
+    },
+    "group-permission": {
+      "menu": "صلاحيات المجموعات",
+      "title": "صلاحيات المجموعات",
+      "title-create": "مجموعة مستخدمين جديدة",
+      "title-edit": "تعديل مجموعة مستخدمين"
+    },
+    "user": {
+      "menu": "المستخدمين",
+      "title": "المستخدمين",
+      "title-create": "مستخدم جديد",
+      "title-edit": "تعديل مستخدم",
+      "user-id": "رقم المستخدم",
+      "user-name": "إسم المستخدم",
+      "emp-name": "إسم الموظف",
+      "group-name": "إسم المحموعة",
+      "sales": "بائع",
+      "status": "الحالة",
+      "language": "اللغة",
+      "discountValue": "قيمة الخصم",
+      "brand": " العلامة التجارية ",
+      "branch": "الفرع",
+      "rePassword": " إعادة كلمة المرور ",
+      "password": "كلمة السر ",
+      "userprepaid": "نسبة الدفعة المقدمة",
+      "userdiscount": "نسبة الخصم المسموح به"
+    },
+    "user-privileges": {
+      "menu": "صلاحيات المستخدم",
+      "title": "صلاحيات المستخدم",
+      "user-name": "إسم المستخدم"
+    },
+    "change-password": {
+      "menu": "تغيير كلمة المرور",
+      "title": "تغيير كلمة المرور",
+      "user-name": "إسم المستخدم",
+      "password": "كلمة المرور القديمة ",
+      "newPassword": "كلمة المرور الجديدة ",
+      "confirmPass": "إعادة كلمة المرور"
+    },
+    "change-branch": {
+      "menu": "تغيير الفرع",
+      "title": "تغيير الفرع"
+    },
+    "change-language": {
+      "menu": "تغيير اللغة",
+      "title": "تغيير اللغة"
+    },
+
+    "user-branches": {
+      "menu": "فروع المستخدم",
+      "title": "ربط المستخدمين مع الفروع"
+    },
+    "user-stores": {
+      "menu": "مستودعات المستخدم",
+      "title": "ربط المستخدمين مع المستودعات",
+      "store-id": "رقم المستودع",
+      "store-name": "إسم المستودع"
+    },
+    "user-cash": {
+      "menu": "صناديق المستخدم",
+      "title": "ربط المستخدمين مع الخزائن"
+    },
+    "user-bank": {
+      "menu": "حسابات المستخدم",
+      "title": "ربط المستخدمين مع الحسابات البنكية"
+    },
+    "system-transaltion": {
+      "menu": "تعريب النظام",
+      "title": "تعريب النظام",
+      "title-create": "إضافة تعريب النظام",
+      "title-edit": "تعديل تعريب النظام"
+    }
+  },
+  "main-system": {
+    "menu": "النظام الرئيسي",
+    "company": {
+      "menu": "الشركة",
+      "title": "الشركة",
+      "company-data": "بيانات الشركة"
+    },
+    "brand": {
+      "menu": "العلامات التجارية",
+      "title": "العلامات التجارية",
+      "title-create": "علامات تجارية جديدة",
+      "title-edit": "تعديل علامات تجارية"
+    },
+    "country": {
+      "menu": "الدول",
+      "title": "الدول",
+      "title-create": "دولة جديد",
+      "title-edit": "تعديل دولة"
+    },
+    "state": {
+      "menu": "الولايات",
+      "title": "الولايات",
+      "title-create": "ولاية جديد",
+      "title-edit": "تعديل ولاية"
+    },
+    "city": {
+      "menu": "المدن",
+      "title": "المدن",
+      "title-create": " مدينة جديدة",
+      "title-edit": "تعديل مدينة"
+    },
+    "branch": {
+      "menu": "الفروع",
+      "title": "الفروع",
+      "title-create": "فرع جديد",
+      "title-edit": "تعديل فرع"
+    },
+    "department": {
+      "menu": "الادارات",
+      "title": "الادارات",
+      "title-create": "إدارة جديدة",
+      "title-edit": "تعديل ادارة"
+    },
+    "section": {
+      "menu": "الأقسام",
+      "title": "الأقسام",
+      "title-create": "قسم جديد",
+      "title-edit": "تعديل قسم"
+    },
+    "employee": {
+      "menu": "الموظفين",
+      "title": "الموظفين",
+      "title-create": "موظف جديد",
+      "title-edit": "تعديل موظف"
+    },
+    "warehouse": {
+      "menu": "المستودعات الرئيسية",
+      "title": "المستودعات الرئيسية",
+      "title-create": "مستودع جديد",
+      "title-edit": "تعديل مستودع"
+    },
+    "location": {
+      "menu": "المخازن الفرعية",
+      "title": "المخازن",
+      "title-create": "مخزن جديد",
+      "title-edit": "تعديل مخزن"
+    },
+    "customer": {
+      "menu": "العملاء",
+      "title": "عملاء التفصيل",
+      "title-create": "عميل جديد",
+      "title-edit": "تعديل عميل"
+    },
+    "supplier": {
+      "menu": "الموردين",
+      "title": "الموردين",
+      "title-create": "مورد جديد",
+      "title-edit": "تعديل مورد"
+    }
+  },
+  "product-management": {
+    "menu": "إدارة المنتجات",
+    "products-tree": {
+      "menu": "شجرة المنتجات",
+      "title": "شجرة المنتجات"
+    },
+    "item-type": {
+      "menu": "أنواع المنتجات",
+      "title": "أنواع الاصناف"
+    },
+    "model": {
+      "menu": "مكونات الموديل",
+      "title": "مكونات الصنف"
+    },
+    "measurement-unit": {
+      "menu": "وحدات القياس",
+      "title": "وحدات القياس",
+      "title-create": "وحدة قياس جديدة",
+      "title-edit": "تعديل وحدة قياس"
+    },
+    "product-details": {
+      "menu": "تفاصيل المنتجات",
+      "title": "تفاصيل المنتجات",
+      "title-create": "نوع تفاصيل منتجات جديد",
+      "title-edit": "تعديل نوع تفاصيل منتجات"
+    },
+    "collar": {
+      "menu": "الياقات",
+      "title": "أنواع الياقات",
+      "title-create": "ياقة جديدة",
+      "title-edit": "تعديل ياقة"
+    },
+    "taktak": {
+      "menu": "الطقطق",
+      "title": "أنواع الطقطق",
+      "title-create": "طقطق جديد",
+      "title-edit": "تعديل طقطق"
+    },
+    "jabzour": {
+      "menu": "الجبزور",
+      "title": "أنواع الجبزور",
+      "title-create": "جبزور جديد",
+      "title-edit": "تعديل جبزور"
+    },
+    "sleeve": {
+      "menu": "الأكمام",
+      "title": "أنواع الأكمام",
+      "title-create": "كم جديد",
+      "title-edit": "تعديل كم"
+    },
+    "kabak": {
+      "menu": "الكبك",
+      "title": "أنواع الكبكات",
+      "title-create": "كبك جديد",
+      "title-edit": "تعديل كبك"
+    },
+    "sleeve-jabzour": {
+      "menu": "جبزور الكم",
+      "title": "أنواع جبزور الأكمام",
+      "title-create": "جبزور كم جديد",
+      "title-edit": "تعديل جبزور كم"
+    },
+    "chest-pocket": {
+      "menu": "جيب الصدر",
+      "title": "أنواع جيب الصدر",
+      "title-create": "جيب صدر جديد",
+      "title-edit": "تعديل جيب صدر"
+    },
+    "side-pocket": {
+      "menu": "جيب الجنب",
+      "title": "أنواع جيب الجنب",
+      "title-create": "جيب جنب جديد",
+      "title-edit": "تعديل جيب جنب"
+    },
+    "hashwa": {
+      "menu": "الحشوات",
+      "title": "أنواع الحشوات",
+      "title-create": "حشوة جديدة",
+      "title-edit": "تعديل حشوة"
+    },
+    "tatreez": {
+      "menu": "التطريز",
+      "title": "أنواع التطريز",
+      "title-create": "تطريز جديد",
+      "title-edit": "تعديل تطريز"
+    },
+    "unit-conversion": {
+      "menu": "معاملات التحويل",
+      "title": "معاملات التحويل",
+      "title-create": "معامل تحويل جديد",
+      "title-edit": "تعديل معامل تحويل"
+    }
+  },
+  "inventory": {
+    "menu": "المخازن",
+    "reports": "التقارير",
+    "withdraw-type": {
+      "menu": "أنواع صرف المواد الخام",
+      "title": "أنواع صرف المواد الخام",
+      "title-create": "نوع صرف جديد",
+      "title-edit": "تعديل نوع صرف"
+    },
+    "transaction-in-type": {
+      "menu": "الأرصــدة الإفتتاحية للمخــزون",
+      "title": "الأرصــدة الإفتتاحية للمخــزون",
+      "title-create": "رصيد إفتتاحي جديد",
+      "title-edit": "تعديل رصيد إفتتاحي"
+    },
+    "good-transfer": {
+      "menu": "تحويلات البضائع",
+      "title": "تحويلات البضائع",
+      "title-create": "تحويل بضاعة الى فرع",
+      "title-edit": "تعديل تحويل بضاعة الى فرع"
+    },
+    "good-receive": {
+      "menu": "إستلام البضائع",
+      "title": "إستلام البضائع",
+      "title-create": "إستلام بضاعة من فرع",
+      "title-edit": "إستلام بضاعة من فرع"
+    },
+    "withdraw-raw-material": {
+      "menu": "صرف مواد الخام",
+      "title": "صرف مواد الخام",
+      "title-create": "صرف مواد خام جديدة",
+      "title-edit": "تعديل صرف مواد خام"
+    },
+    "inventory-count": {
+      "menu": "التسويات الجردية للمخزون",
+      "title": "التسويات الجردية للمخزون",
+      "title-create": "تسوية جردية جديدة",
+      "title-edit": "تعديل تسوية جردية "
+    },
+    "inventory-item-adjustment": {
+      "menu": "التسوية الجردية للصنف",
+      "title": "التسوية الجردية للصنف"
+    },
+    "item-movement-card": {
+      "title": "كارت حركة الصنف"
+    },
+    "group-items": {
+      "title": "أصناف المجموعة"
+    },
+    "group-items-balance": {
+      "title": "أرصدة أصناف المجموعات"
+    },
+    "item-balance": {
+      "title": "رصيد الصنف"
+    },
+    "item-cost-rate": {
+      "title": "متوسط تكلفة الصنف"
+    },
+    "item-purchase-price": {
+      "title": "سعر شراء الصنف"
+    },
+    "items-reorder-point": {
+      "title": "نقطة إعادة طلب الاصناف"
+    },
+    "stock-item-movements": {
+      "title": "حركة أصناف المخزن"
+    },
+    "supplier-item-movements": {
+      "title": "حركة أصناف المورد"
+    },
+    "stock-item-balance-and-cost": {
+      "title": "أرصدة أصناف المخزن بالتكلفة"
+    },
+    "search-items": {
+      "title": "أستعلام الأصناف"
+    },
+    "items-safety-point": {
+      "title": "حد أمان الأصناف"
+    },
+    "stock-item-balance": {
+      "title": "أرصدة أصناف المخزن"
+    }
+  },
+  "purchasing": {
+    "menu": "المشتريات",
+    "credit-invoice": {
+      "menu": "فواتير المشتريات الآجلة",
+      "title": "فواتير المشتريات الآجلة",
+      "title-create": "فاتورة مشتريات آجل جديدة",
+      "title-edit": "تعديل فاتورة مشتريات آجل"
+    },
+    "cash-invoice": {
+      "menu": "فواتير المشتريات النقدية",
+      "title": "فواتير المشتريات النقدية",
+      "title-create": "فاتورة مشتريات نقدية جديدة",
+      "title-edit": "تعديل فاتورة مشتريات نقدية"
+    },
+    "Outstandinginvoicevalue":"قيمة الفاتورة المستحقة"
+  },
+  "sales": {
+    "GentlemensRotation":"دوران السادة",
+    "GentlemensHandView":"عرض اليد السادة",
+    "Al-BakkEra":"دوران الكبك",
+    "LengthofAl-Jubezor":"طول الجبزور",
+    "GentlemensCollarDisplay":"عرض ياقة سادة",
+    "Flip-flopShow":"عرض القلاب",
+    "GentlemenCollar":"ياقة سادة",
+    "ChestPocketHeight":"ارتفاع جيب الصدر",
+    "AlSudairi":"مقاسات السديري",
+    "PantsSizes":"مقاسات السروال",
+    "DetailsOfTheDress":"تفاصيل الثوب",
+    "DressDetailPhotos":"صور تفصيل الثوب",
+    "ChangeTheCloth":"تغير القماش",
+    "minimum-value":"الحد الأدنى للقيمة",
+    "maximum-value":"القيمة القصوى",
+    "default-value":"القيمة الافتراضية",
+    "select-photo":"أختر صورة",
+    "menu": "المبيعات",
+    "sales-order": {
+      "menu": "أمر بيع",
+      "title": "أمر بيع",
+      "title-create": "أمر بيع جديد",
+      "title-edit": "تعديل أمر بيع"
+    },
+    "sales-order-type": {
+      "menu": "أنواع أوامر البيع",
+      "title": "أنواع أوامر البيع",
+      "title-create": "أنواع أوامر البيع  جديدة",
+      "title-edit": "تعديل أنواع أوامر البيع"
+    },
+    "thobe-size": {
+      "menu": "مقاسات الثوب",
+      "title": "مقاسات الثوب",
+      "title-create": "مقاسات الثوب جديدة",
+      "title-edit": "تعديل مقاسات الثوب"
+    },
+    "size-man-update": "تعديل مقاسات العميل",
+    "serwal-measurements": {
+      "menu": "مقاسات السروال",
+      "title": "مقاسات السروال",
+      "title-create": "مقاسات السروال جديدة",
+      "title-edit": "تعديل مقاسات السروال"
+    },
+    "thobe-measurements": {
+      "menu": "مقاسات الثوب",
+      "title": "مقاسات الثوب",
+      "title-create": "مقاسات الثوب جديدة",
+      "title-edit": "تعديل مقاسات الثوب"
+    },
+    "sedery-measurements": {
+      "menu": "مقاسات السديرى",
+      "title": "مقاسات السديرى",
+      "title-create": "مقاسات السديرى جديدة",
+      "title-edit": "تعديل مقاسات السديرى "
+    },
+    "sales-orders-ready": {
+      "menu":"فاتوره نقديه قماش",
+      "title":"فاتوره نقديه قماش",
+      "title-create":"فاتوره نقديه قماش جديدة",
+      "title-edit":"تعديل فاتوره نقديه قماش "
+    },
+    "cash-invoice-type":{
+      "menu":"فاتوره نقديه إكسسوارات",
+      "title":"فاتوره نقديه إكسسوارات",
+      "title-create":" فاتوره نقديه إكسسوارات جديدة",
+      "title-edit":"تعديل فاتوره نقديه إكسسوارات "
+    },
+    "sales-help": {
+      "title": "شرح أمر البيع"
+    },
+    "size-man": {
+      "title": "طلب تعديل مقاسات العميل",
+      "menu": "ادخال مقاسات"
+    },
+    "recieve-order": {
+      "menu": "إستلام من التصنيع",
+      "title": "إستلام بضاعة من الانتاج"
+    },
+    "daily-sales":{
+      "menu":"المبيعات اليومية"
+      
+    }
+  },
+  "offers-management": {
+    "menu": "إدارة العروض",
+    "offer-type": {
+      "menu": "أنواع العروض",
+      "title": "أنواع العروض",
+      "title-create": "نوع عرض جديد ",
+      "title-edit": "تعديل نوع عرض"
+    },
+    "offer-reason": {
+      "menu": "أسباب العروض",
+      "title": "أسباب العروض",
+      "title-create": "سبب عرض جديد",
+      "title-edit": "تعديل سبب عرض"
+    },
+    "groups-offers": {
+      "menu": "عروض المجموعات",
+      "title": "عروض المجموعات",
+      "title-create": "  عرض مجموعات جديدة",
+      "title-edit": "تعديل عرض مجموعات"
+    },
+    "items-offers": {
+      "menu": "عروض الأصناف",
+      "title": "عروض الأصناف",
+      "title-create": "عرض أصناف جديد",
+      "title-edit": "تعديل عرض أصناف"
+    }
+  },
+  "sales-reports": {
+    "menu": "تقارير المبيعات",
+    "cash-invoice": {
+      "menu": "الفواتير النقدية"
+    },
+    "cash-invoice-items":{
+      "menu":"أصناف الفواتير النقدية"
+    },
+    "cash-invoice-details": {
+      "menu": "تفاصيل الفواتير النقدية"
+    },
+    "sales-order": {
+      "menu": "أوامر البيع"
+    },
+    "sales-order-items": {
+      "menu": "أصناف أوامر البيع"
+    },
+    "sales-order-details": {
+      "menu": "تفاصيل أوامر البيع"
+    },
+    "sales-order-customer-delivery": {
+      "menu": "تسليم أوامر البيع للعملاء",
+      "total-tax-free":"الاجمالى بدون الضريبة",
+      "down-payment-value": "قيمة الدفعة المقدمة",
+      "down-payment-ratio":"نسبة الدفعة المقدمة",
+      "pay-ratio":"نسبة المدفوع",
+      "bill-value":"قيمة الفاتورة"
+    },
+    "sales-order-details-cost": {
+      "menu": "تفاصيل أوامر البيع بالتكلفة"
+    },
+    "sales-order-branch-delivery": {
+      "menu": "تسليم أوامر البيع للفروع"
+    },
+    "salesman-commission": {
+      "menu": "عمولة البائعين",
+      "commission-value":"قيمة العمولة",
+      "total-after-commission":"الإجمالي بعد العمولة"
+    },
+    "sales-order-invoice": {
+      "menu": "فواتير أوامر البيع"
+    },
+    "sales-order-embroidery": {
+      "menu": "أوامر بيع التطريز"
+    },
+    "change-size-orders": {
+      "menu": "طلبات تغيير المقاس"
+    },
+    "group-summary": {
+      "menu": "ملخص حركة المجموعات",
+      "outer-cloth":"كمية القماش الخارجى",
+      "cloth-inside":"كمية القماش الداخلى",
+      "group-no":"رقم المجموعة",
+      "group-name":"إسم المجموعة"
+    },
+    "branch-fabric-consumption": {
+      "menu": "إستهلاك الفرع من القماش"
+    },
+    "customer-summary": {
+      "menu": "ملخص حركة العملاء",
+      "number-of-orders":"عدد الأوامر",
+      "order-value":"قيمة الأوامر",
+      "value-of-discounts":"قيمة الخصومات",
+      "the-amount-of-dresses":"كمية الاثواب",
+      "amount-of-pants":"كمية السراويل",
+      "amount-of-sidiris":"كمية السديريات",
+      "amount-of-radish":"كمية الدجل",
+      "select":"اختيار"
+    },
+    "fabric-sales": {
+      "menu": "مبيعات الأقمشة"
+    },
+    "model-sales": {
+      "menu": "مبيعات الموديلات"
+    },
+    "cash-collections": {
+      "menu": "تحصيلات الصندوق"
+    },
+    "daily-sales": {
+      "menu": "المبيعات اليومية",
+      "sales-order":"أوامر البيع",
+      "cash-invoice":"الفواتير النقدية",
+      "treasury-collections":"تحصيلات الخزنة"
+    },
+    "sales-statistics":{
+      "menu":"إحصائيات المبيعات",
+      "detail-sales":"مبيعات التفصيل",
+      "total-quantities":"إجمالى الكميات",
+      "total-payment":"إجمالى المدفوع",
+      "new-customers":"العملاء الجدد",
+      "old-customers":"العملاء القديمة",
+      "ready-sales":"مبيعات الجاهز"
+    },
+    "sales-shift":{
+      "menu":"تقرير الوردية"
+    },
+    "search-prices":{
+      "menu":"البحث عن الأسعار",
+      "accessory-no":"رقم الملحق",
+      "medium": "سعر المتوسط"
+    }
+  },
+  "production":{
+    "menu":"الإنتاج",
+    "production-reports":{
+      "menu":"تقارير الإنتاج"
+    },
+    "setting":{
+      "menu":"الإعدادات"
+    },
+    "production-operations-types":"أنواع عمليات الانتاج",
+    "production-operation-workers":{
+      "menu":"عمال عملية الإنتاج",
+      "title":" عملية إنتاج"
+    },
+    "production-worker-category":{
+      "menu":"مجموعات عمال الإنتاج",
+      "title-create":"مجموعة عمال إنتاج جديدة",
+      "title-edit":"تعديل مجموعة عمال إنتاج"
+    },
+    "production-lines":{
+      "menu":"خطوط الإنتاج",
+      "title-create":"خط إنتاج جديد",
+      "title-edit":"تعديل مجموعة عمال إنتاج"
+    },
+    "production-operations":{
+      "menu":"عمليات الإنتاج",
+      "title-create":"عملية إنتاج جديدة",
+      "title-edit":"تعديل عملية إنتاج"
+    },
+    "production-costs":{
+      "menu":"تكاليف الإنتاج الإضافية",
+      "title":"تكاليف الإنتاج",
+      "title-create":"تكلفة إنتاج جديدة",
+      "title-edit":"تعديل تكلفة إنتاج"
+    },
+    "production-settings":{
+      "menu":"إعدادات الإنتاج",
+      "title":"إعدادات الإنتاج",
+      "title-edit":"تعديل إعداد إنتاج"
+    },
+    "production-workers":{
+      "menu":"عمال الإنتاج",
+      "title":"عمال الإنتاج",
+      "title-create":"عامل إنتاج جديد",
+      "title-edit":"تعديل عامل إنتاج"
+    },
+    "workers":{
+      "menu":"عمال الإنتاج"
+    },
+    "operation-worker-salary":{
+      "menu":"راتب عمال العمليات الإنتاجية"
+    },
+    "operation-total-salary":{
+      "menu":"إجمالى رواتب العمليات الإنتاجية"
+    },
+    "production-order-cost":{
+      "menu":"تكاليف أوامر الإنتاج"
+    },
+    "print-production-order":{
+      "menu":"طباعة أوامر الإنتاج",
+      "title":"طباعة أوامر الإنتاج"
+    },
+    "receive-production-orders":{
+      "menu":"توزيع أوامر الإنتاج"
+    },
+    "close-production-order":{
+      "menu":"إغلاق أوامر الإنتاج",
+      "title-close":"إغلاق"
+    },
+    "production-order-raw-material":{
+      "menu":"صرف المواد الخام لأوامر الإنتاج"
+    },
+    "hourly-cost":"تكلفة ساعة العمل",
+    "duration":"المدة",
+    "youtube-link":"Youtube Link"
+  },
+  "accounting":{
+    "menu":"الحسابات",
+    "account-setting":{
+      "menu":"اعدادات الحسابات",
+      "title":"اعدادات الحسابات"
+    },
+    "cost-center":{
+      "menu":"مراكز التكلفة",
+      "title":"مراكز التكلفة"
+    },
+    "account-group":{
+      "menu":"مجموعات الحسابات",
+      "title":"المجموعات المحاسبية",
+      "title-create":"مجموعة حسابية جديدة",
+      "title-edit":"تعديل مجموعة حسابية"
+    },
+    "account-chart":{
+      "menu":"شجرة الحسابات",
+      "title":"شجرة الحسابات"
+    },
+    "system-account":{
+      "menu":"حسابات الأنظمة",
+      "title":"حسابات الأنظمة"
+    },
+    "financial-period":{
+      "menu":"الفترات المالية",
+      "title":"الفترات المالية",
+      "title-create":"فترة مالية جديدة",
+      "title-edit":"تعديل فترة مالية"
+    },
+    "journal-type":{
+      "menu":"انواع اليوميات",
+      "title":"انواع اليوميات",
+      "title-create":"نوع يومية جديدة",
+      "title-edit":"تعديل نوع يومية"
+    },
+    "currency":{
+      "menu":"العملات",
+      "title":"العملات",
+      "title-create":"عملة جديدة",
+      "title-edit":"تعديل عملة"
+    },
+    "cash-box":{
+      "menu":"الصناديق",
+      "title":"الصناديق",
+      "title-create":"صندوق جديد",
+      "title-edit":"تعديل صندوق"
+    },
+    "bank":{
+      "menu":"البنوك",
+      "title":"البنوك",
+      "title-create":"بنك جديد",
+      "title-edit":"تعديل بنك"
+    },
+    "bank-account":{
+      "menu":"الحسابات البنكية",
+      "title":"الحسابات البنكية",
+      "title-create":"حساب بنك جديد",
+      "title-edit":"تعديل حساب بنك"
+    },
+    "journal-voucher":{
+      "menu":"قيود اليومية",
+      "title":"قيود اليومية",
+      "title-create":"قيد يومية جديد",
+      "title-edit":"تعديل قيد يومية"
+    },
+    "cash-receipt":{
+      "menu":"سند قبض نقــدية",
+      "title":"سند قبض نقــدية",
+      "title-create":"سند قبض نقــدية جديد",
+      "title-edit":"تعديل سند قبض نقــدية"
+    },
+    "cash":{
+      "menu":"سند صرف نقــدية",
+      "title":"سند صرف نقــدية",
+      "title-create":"سند صرف نقــدية جديد",
+      "title-edit":"تعديل سند صرف نقــدية"
+    },
+    "cheque-receipt":{
+      "menu":"سند قبض حساب بنكى",
+      "title":"سند قبض حساب بنكى",
+      "title-create":"سند قبض حساب بنكى جديد",
+      "title-edit":"تعديل سند قبض حساب بنكى"
+    },
+    "cheque":{
+      "menu":"سند صرف حساب بنكى",
+      "title":"سند صرف حساب بنكى",
+      "title-create":"سند صرف حساب بنكى جديد",
+      "title-edit":"تعديل سند صرف حساب بنكى"
+    },
+    "vat-calculation":{
+      "menu":"حساب ضريبة القيمة المضافة",
+      "title":"حساب ضريبة القيمة المضافة"
+    },
+    "close-financial-year":{
+      "menu":"اغلاق السنة المالية",
+      "title":"اغلاق السنة المالية"
+    },
+    "account-statement":{
+      "menu":"كشف حساب",
+      "title":"كشف حساب"
+    },
+    "main-account-statement":{
+      "menu":"كشف حساب رئيسي",
+      "title":"كشف حساب رئيسي"
+    },
+    "cost-center-statement":{
+      "menu":"تقرير مراكز التكلفة",
+      "title":"تقرير مراكز التكلفة"
+    },
+    "trial-balance-statement":{
+      "menu":"ميزان المراجعة",
+      "title":"ميزان المراجعة"
+    },
+    "profit-loss-statement":{
+      "menu":"قائمة الارباح و الخسائر",
+      "title":"قائمة الارباح و الخسائر"
+    },
+    "balance-sheet-statement":{
+      "menu":"الميزانية العمومية",
+      "title":"الميزانية العمومية"
+    }
+
+  }
+}

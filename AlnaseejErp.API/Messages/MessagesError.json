@@ -1,0 +1,197 @@
+﻿{
+  "Messages": [
+    {
+      "Id": 5001,
+      "DescriptionAR": "حدث خطأ ما !",
+      "DescriptionEN": "An error has occurred !"
+    },
+    {
+      "Id": 5002,
+      "DescriptionAR": "ليس لديك صلاحيه !",
+      "DescriptionEN": " Un Authorized !"
+    },
+    {
+      "Id": 5003,
+      "DescriptionAR": "حدث خطأ اثنا تعديل الباينات !",
+      "DescriptionEN": " Error Occured While Updating The Group !"
+
+    },
+    {
+      "Id": 5004,
+      "DescriptionAR": "حدث خطأ اثناء الحفظ !",
+      "DescriptionEN": " Error Occured While Saving Updates !"
+
+    },
+    {
+      "Id": 5005,
+      "DescriptionAR": "كلمة المرور وتأكيد كلمة المرور غير متطابقين !",
+      "DescriptionEN": "Password and confirm password doesn't match  !"
+
+    },
+    {
+      "Id": 5006,
+      "DescriptionAR": "حدث خطأ اثناء حذف البيانات!",
+      "DescriptionEN": "Error Ocuuerd While Deleting Data !"
+
+    },
+    {
+      "Id": 5007,
+      "DescriptionAR": "خطا في البيانات المدخله !",
+      "DescriptionEN": "Invalid Data !"
+
+    },
+    {
+      "Id": 5008,
+      "DescriptionAR": " خطأ اثناء الترحيل !",
+      "DescriptionEN": "Error Occured While posting sales order !"
+
+    },
+    {
+      "Id": 5009,
+      "DescriptionAR": " خطأ بالملف  !",
+      "DescriptionEN": "Ivalid file Attachment !"
+
+    },
+    {
+      "Id": 5010,
+      "DescriptionAR": "! يرجي تسجيل الدخول اولا",
+      "DescriptionEN": "Invalid Login !"
+
+    },
+    {
+      "Id": 5011,
+      "DescriptionAR": "  خطأ في تحديث طلب الاستلام",
+      "DescriptionEN": " Error Update Receive Order !"
+
+    },
+    {
+      "Id": 5012,
+      "DescriptionAR": "  خطأ في الاسعار سعر العنصر يجب ان يكون لكبر من {0} ",
+      "DescriptionEN": "Error in price. the  price must be greater than {0}"
+
+    },
+    {
+      "Id": 5013,
+      "DescriptionAR": " الدفعه المقدمه اقل من الحد الادني ",
+      "DescriptionEN": "The prepaid payment is less than the minimum !"
+
+    },
+    {
+      "Id": 5014,
+      "DescriptionAR": "أمر المبيعات المحدد غير موجود",
+      "DescriptionEN": "the sales order specified not found!"
+    },
+    {
+      "Id": 5015,
+      "DescriptionAR": "  خطأ اثناء ترحيل البيانات",
+      "DescriptionEN": "Error While posting Data !"
+    },
+    {
+      "Id": 5020,
+      "DescriptionAR": "!",
+      "DescriptionEN": "Error Update Receive Order!"
+    },
+    {
+      "Id": 5016,
+      "DescriptionAR": "لم يتم طلب تعديل لامر البيع !",
+      "DescriptionEN": " there is no size update request for this sales order ! "
+    },
+    {
+      "Id": 5021,
+      "DescriptionAR": "خطأ في ضريبه القيمه المضافة !",
+      "DescriptionEN": "Validation Error Incorrect vat ! "
+
+    },
+    {
+      "Id": 5022,
+      "DescriptionAR": " !",
+      "DescriptionEN": " Validation Error Incorrect TotalPrice ! "
+
+    },
+    {
+      "Id": 5023,
+      "DescriptionAR": " !",
+      "DescriptionEN": " Validation Error Invalide NetValue ! "
+
+    },
+    {
+      "Id": 5024,
+      "DescriptionAR": " !",
+      "DescriptionEN": " Validation Error Invalide Discount ! "
+
+    },
+    {
+      "Id": 5024,
+      "DescriptionAR": " !",
+      "DescriptionEN": " Validation Error Invalide Discount ! "
+
+    },
+    {
+      "Id": 5031,
+      "DescriptionAR": " غير قادر علي تصدير الملف !",
+      "DescriptionEN": "Can't Export File ' ! "
+
+    },
+    {
+      "Id": 5032,
+      "DescriptionAR": " هذا العنصر غير متوفر في المخزن !",
+      "DescriptionEN": " this Item not exit in the Inventory ! "
+
+    },
+    {
+      "Id": 5033,
+      "DescriptionAR": "نوع الفاتورة النقدية خطأ !",
+      "DescriptionEN": "Invalid cash invoice type !"
+    },
+    {
+      "Id": 5034,
+      "DescriptionAR": "حدث خطأ اثناء الترحيل  !",
+      "DescriptionEN": "Error Occured While Posting  !"
+    },
+    {
+      "Id": 5036,
+      "DescriptionAR": "There is no enough balance form this item.",
+      "DescriptionEN": "There is no enough balance form this item."
+    },
+    {
+      "Id": 5037,
+      "DescriptionAR": "Please Inter Valide Size ",
+      "DescriptionEN": "برجاء ادخال المقاسات"
+    },
+    {
+      "Id": 5038,
+      "DescriptionAR": "لا يمكن أن تكون إدخالات دفتر اليومية أقل من 2",
+      "DescriptionEN": "Journal entries can't be less than 2"
+    },
+    {
+      "Id": 5039,
+      "DescriptionAR": "مركز التكلفة مطلوب",
+      "DescriptionEN": "Cost center is required"
+    },
+    {
+      "Id": 5040,
+      "DescriptionAR": "رقم حساب قيد اليومية مكرر",
+      "DescriptionEN": "Duplicate journal entry account number"
+    },
+    {
+      "Id": 5041,
+      "DescriptionAR": "المبلغ المدين لا يساوي المبلغ الدائن",
+      "DescriptionEN": "The debit amount does not equal the credit amount"
+    },
+    {
+      "Id": 5042,
+      "DescriptionAR": "نوع القيد غير موجود",
+      "DescriptionEN": "Journal type not exist"
+    },
+    {
+      "Id": 5043,
+      "DescriptionAR": "مبلغ الحساب الفرعي غير صحيح",
+      "DescriptionEN": "Invalid sub account amount"
+    },
+    {
+      "Id": 5044,
+      "DescriptionAR": "حساب غير صحيح",
+      "DescriptionEN": "Invalid Account"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    
+    "EnglishName": "Customers",
+    "ArabicName": "العملاء",
+    "Description": "",
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    
+    "EnglishName": "Suppliers",
+    "ArabicName": "الموردين",
+    "Description": "",
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    
+    "EnglishName": "Employees",
+    "ArabicName": "الموظفين",
+    "Description": "",
+    "Active": true,
+    "IsDeleted": false
+  },
+  
+]

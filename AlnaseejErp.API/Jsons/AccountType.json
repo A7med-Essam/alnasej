@@ -1,0 +1,18 @@
+[
+  {
+    "ID": 1,
+    "EnglishName": "Debit",
+    "ArabicName": "مــدين",
+    "Description": "",
+    "Active": true,
+    "IsDeleted": false
+  },
+  {
+    "ID": 2,
+    "EnglishName": "Credit",
+    "ArabicName": "دائــن",
+    "Description": "",
+    "Active": true,
+    "IsDeleted": false
+  }
+]

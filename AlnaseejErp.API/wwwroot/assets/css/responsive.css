@@ -1,0 +1,21 @@
+@media (max-width:768px){
+    
+  .navbar{
+    left: 50px;
+  }
+  .main-panel,
+  .main-panel.side-closed{
+    padding-inline-start: 56px;
+  }
+  .main-panel.side-closed .side-menu {
+    width: 56px;
+  }
+  .side-footer img,
+  .main-panel.side-closed .nav-item .main-link{
+    margin-inline-start: 3px;
+  }
+  .main-panel.side-closed .side-header img:first-child {
+    width: 40px;
+  }
+  
+}
